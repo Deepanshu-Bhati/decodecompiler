@@ -1,0 +1,10 @@
+[00:00:01.205] Server  LOG      ✓ Ready in 881ms
+[00:00:06.349] Server  LOG      ○ Compiling / ...
+[00:05:23.895] Server  LOG        Reload env: .env
+[00:05:24.187] Server  LOG      ✓ Compiled in 86ms
+[00:20:06.084] Server  LOG        Reload env: .env
+[00:20:06.164] Server  LOG      ✓ Compiled in 40ms
+[00:20:07.946] Server  LOG        Reload env: .env
+[00:20:08.105] Server  LOG      ✓ Compiled in 28ms
+[00:20:09.210] Server  LOG        Reload env: .env
+[00:20:09.325] Server  LOG      ✓ Compiled in 27ms
